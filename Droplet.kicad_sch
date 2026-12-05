@@ -1964,287 +1964,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:BSS138W_C28646265"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BSS138W_C28646265"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda2kicad:SOT-323-3_L2.1-W1.3-P1.30-LS2.3-BR"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C28646265.pdf"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "R+O(宏嘉诚)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "BSS138W"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C28646265"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "MOSFETs"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BSS138W_C28646265_0_1"
-				(polyline
-					(pts
-						(xy -1.78 2.29) (xy -1.78 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.29) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.78) (xy 1.27 1.78) (xy 1.27 2.54) (xy 3.81 2.54) (xy 3.81 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 0.25 -0.51) (xy 0.25 0.51) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0) (xy 1.27 -2.54) (xy 3.81 -2.54) (xy 3.81 -0.76)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -0.51) (xy -1.27 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.29) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.78) (xy -1.27 -1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0.51) (xy 3.05 -0.76) (xy 4.57 -0.76) (xy 3.81 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.83 0.51) (xy 4.32 0.51) (xy 3.3 0.51) (xy 2.79 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "easyeda2kicad:CL05A475MP5NRNC"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3160,6 +2879,333 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "easyeda2kicad:SI1308EDL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SI1308EDL"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:SOT-323_L2.0-W1.3-P1.30-LS2.1-BR"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C4355112.pdf"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "VBsemi(微碧半导体)"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SI1308EDL-VB"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C4355112"
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SI1308EDL_0_1"
+				(polyline
+					(pts
+						(xy -3.81 1.27) (xy 0.76 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.76 3.56) (xy 0.76 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.56) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.05) (xy 3.81 3.05) (xy 3.81 3.81) (xy 6.35 3.81) (xy 6.35 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 2.79 0.76) (xy 2.79 1.78) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 3.81 1.27) (xy 3.81 -1.27) (xy 6.35 -1.27) (xy 6.35 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.76) (xy 1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.02) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 3.81)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -0.51) (xy 1.27 -0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 -2.29)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -3.81) (xy 3.81 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 1.78) (xy 5.59 0.51) (xy 7.11 0.51) (xy 6.35 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.37 1.78) (xy 6.86 1.78) (xy 5.84 1.78) (xy 5.33 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -6.35 1.27 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 3.81 -6.35 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 3.81 6.35 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -3672,6 +3718,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 45.72) (xy 118.11 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5051444f-c23c-4d35-890b-e15f17a43ca9")
+	)
+	(wire
+		(pts
 			(xy 58.42 48.26) (xy 60.96 48.26)
 		)
 		(stroke
@@ -4051,7 +4107,7 @@
 		(uuid "121c51a1-7729-4f8f-b6c7-dcf5d15f896e")
 	)
 	(label "blue"
-		(at 170.18 41.91 0)
+		(at 172.72 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4061,7 +4117,7 @@
 		(uuid "29e5a111-ded5-40a1-9c10-9c835f5b99e8")
 	)
 	(label "PA6"
-		(at 184.15 46.99 180)
+		(at 181.61 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4101,7 +4157,7 @@
 		(uuid "4cf67a80-a271-4eee-8d31-8c5301303cfd")
 	)
 	(label "white"
-		(at 189.23 41.91 0)
+		(at 191.77 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4121,7 +4177,7 @@
 		(uuid "5f2be9bc-a2f3-4c24-b702-29a3122af697")
 	)
 	(label "PA1"
-		(at 146.05 46.99 180)
+		(at 143.51 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4141,7 +4197,7 @@
 		(uuid "77158a2a-a69d-4e2a-b971-cf8047bd032a")
 	)
 	(label "green"
-		(at 151.13 41.91 0)
+		(at 153.67 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4151,7 +4207,7 @@
 		(uuid "7771c914-dfcd-41c6-b590-2583176be593")
 	)
 	(label "PA2"
-		(at 165.1 46.99 180)
+		(at 162.56 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4161,7 +4217,7 @@
 		(uuid "78f83dff-f2e5-4ed4-acf5-46fa926bb2d9")
 	)
 	(label "red"
-		(at 130.81 41.91 0)
+		(at 133.35 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4221,7 +4277,7 @@
 		(uuid "bd8cc871-ae91-41ca-be4d-fd6da5f75e52")
 	)
 	(label "PA0"
-		(at 120.65 46.99 180)
+		(at 116.84 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4312,7 +4368,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 130.81 52.07 0)
+		(at 133.35 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4323,7 +4379,7 @@
 		(fields_autoplaced yes)
 		(uuid "0421d4a5-cd78-4b15-ac2d-d03a5a797c5a")
 		(property "Reference" "#PWR04"
-			(at 130.81 58.42 0)
+			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4334,7 +4390,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 130.81 57.15 0)
+			(at 133.35 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4344,7 +4400,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 52.07 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4411,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 52.07 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4366,7 +4422,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 130.81 52.07 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +5322,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BSS138W_C28646265")
+		(lib_id "easyeda2kicad:SI1308EDL")
 		(at 129.54 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -5299,8 +5355,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-323-3_L2.1-W1.3-P1.30-LS2.3-BR"
-			(at 129.54 59.69 0)
+		(property "Footprint" "easyeda2kicad:SOT-323_L2.0-W1.3-P1.30-LS2.1-BR"
+			(at 129.54 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,8 +5366,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C28646265.pdf"
-			(at 129.54 62.23 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4355112.pdf"
+			(at 129.54 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5332,8 +5388,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
-			(at 129.54 64.77 0)
+		(property "Manufacturer" "VBsemi(微碧半导体)"
+			(at 129.54 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,8 +5399,8 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138W"
-			(at 129.54 67.31 0)
+		(property "MPN" "SI1308EDL-VB"
+			(at 129.54 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5354,8 +5410,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28646265"
-			(at 129.54 69.85 0)
+		(property "LCSC Part" "C4355112"
+			(at 129.54 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5384,7 +5440,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BSS138W_C28646265")
+		(lib_id "easyeda2kicad:SI1308EDL")
 		(at 149.86 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -5417,8 +5473,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-323-3_L2.1-W1.3-P1.30-LS2.3-BR"
-			(at 149.86 59.69 0)
+		(property "Footprint" "easyeda2kicad:SOT-323_L2.0-W1.3-P1.30-LS2.1-BR"
+			(at 149.86 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5428,8 +5484,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C28646265.pdf"
-			(at 149.86 62.23 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4355112.pdf"
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5450,8 +5506,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
-			(at 149.86 64.77 0)
+		(property "Manufacturer" "VBsemi(微碧半导体)"
+			(at 149.86 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5461,8 +5517,8 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138W"
-			(at 149.86 67.31 0)
+		(property "MPN" "SI1308EDL-VB"
+			(at 149.86 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5472,8 +5528,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28646265"
-			(at 149.86 69.85 0)
+		(property "LCSC Part" "C4355112"
+			(at 149.86 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +6663,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 52.07 0)
+		(at 172.72 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6618,7 +6674,7 @@
 		(fields_autoplaced yes)
 		(uuid "5dd5e62d-88d0-4bb4-b441-49ae9ed436f0")
 		(property "Reference" "#PWR05"
-			(at 170.18 58.42 0)
+			(at 172.72 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6629,7 +6685,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 57.15 0)
+			(at 172.72 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6639,7 +6695,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 52.07 0)
+			(at 172.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6650,7 +6706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 52.07 0)
+			(at 172.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6661,7 +6717,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 52.07 0)
+			(at 172.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6855,7 +6911,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 189.23 52.07 0)
+		(at 191.77 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6866,7 +6922,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f897d8f-c976-4e59-a923-d067fc12fccc")
 		(property "Reference" "#PWR014"
-			(at 189.23 58.42 0)
+			(at 191.77 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6877,7 +6933,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 57.15 0)
+			(at 191.77 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6887,7 +6943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 52.07 0)
+			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6898,7 +6954,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 52.07 0)
+			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6909,7 +6965,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 52.07 0)
+			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7156,7 +7212,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 52.07 0)
+		(at 153.67 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7167,7 +7223,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6d9f62f-6071-4bf4-8044-a4ef983a6ba3")
 		(property "Reference" "#PWR03"
-			(at 151.13 58.42 0)
+			(at 153.67 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7178,7 +7234,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 57.15 0)
+			(at 153.67 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7188,7 +7244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 52.07 0)
+			(at 153.67 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7199,7 +7255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 52.07 0)
+			(at 153.67 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7210,7 +7266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 52.07 0)
+			(at 153.67 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BSS138W_C28646265")
+		(lib_id "easyeda2kicad:SI1308EDL")
 		(at 168.91 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -7429,8 +7485,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-323-3_L2.1-W1.3-P1.30-LS2.3-BR"
-			(at 168.91 59.69 0)
+		(property "Footprint" "easyeda2kicad:SOT-323_L2.0-W1.3-P1.30-LS2.1-BR"
+			(at 168.91 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7440,8 +7496,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C28646265.pdf"
-			(at 168.91 62.23 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4355112.pdf"
+			(at 168.91 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7462,8 +7518,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
-			(at 168.91 64.77 0)
+		(property "Manufacturer" "VBsemi(微碧半导体)"
+			(at 168.91 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7473,8 +7529,8 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138W"
-			(at 168.91 67.31 0)
+		(property "MPN" "SI1308EDL-VB"
+			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7484,8 +7540,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28646265"
-			(at 168.91 69.85 0)
+		(property "LCSC Part" "C4355112"
+			(at 168.91 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7943,7 +7999,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BSS138W_C28646265")
+		(lib_id "easyeda2kicad:SI1308EDL")
 		(at 187.96 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -7976,8 +8032,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-323-3_L2.1-W1.3-P1.30-LS2.3-BR"
-			(at 187.96 59.69 0)
+		(property "Footprint" "easyeda2kicad:SOT-323_L2.0-W1.3-P1.30-LS2.1-BR"
+			(at 187.96 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7987,8 +8043,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C28646265.pdf"
-			(at 187.96 62.23 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4355112.pdf"
+			(at 187.96 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8009,8 +8065,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
-			(at 187.96 64.77 0)
+		(property "Manufacturer" "VBsemi(微碧半导体)"
+			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8020,8 +8076,8 @@
 				)
 			)
 		)
-		(property "MPN" "BSS138W"
-			(at 187.96 67.31 0)
+		(property "MPN" "SI1308EDL-VB"
+			(at 187.96 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8031,8 +8087,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28646265"
-			(at 187.96 69.85 0)
+		(property "LCSC Part" "C4355112"
+			(at 187.96 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8690,7 +8746,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 123.19 46.99 270)
+		(at 120.65 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8701,7 +8757,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4375b47-b1c0-4c28-b20e-9997c2260b69")
 		(property "Reference" "R11"
-			(at 123.19 41.91 90)
+			(at 120.65 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8711,7 +8767,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 123.19 44.45 90)
+			(at 120.65 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8721,7 +8777,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 123.19 46.99 0)
+			(at 120.65 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8732,7 +8788,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 46.99 0)
+			(at 120.65 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8743,7 +8799,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 123.19 46.99 0)
+			(at 120.65 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
