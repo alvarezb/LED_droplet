@@ -161,34 +161,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_47KR-4702-1_C25792.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4c9b1c6c-633a-4c08-8b38-66ed1829416a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "47KΩ (4702) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b0e7793f-526c-4810-93f2-8d55ea421bb4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "16bd35c4-af53-44c2-89e4-8b0b81179e7a")
+			(uuid "7e1751dc-c836-4281-81e5-1f907cedac9f")
 			(effects
 				(font
 					(size 1 1)
@@ -196,12 +173,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4702TCE"
+		(property "Description" "100R ±1% 0402 (LED current, red)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2e799094-c4b1-48a2-bc33-3b6512201dbb")
+			(uuid "ff5294ff-066d-4938-b1cc-93dc19f48a1c")
 			(effects
 				(font
 					(size 1 1)
@@ -241,30 +217,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c38e2d3b-1fa3-40d5-a1e1-4975abfee9f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "100R ±1% 0402 (LED current, red)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ff5294ff-066d-4938-b1cc-93dc19f48a1c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7e1751dc-c836-4281-81e5-1f907cedac9f")
 			(effects
 				(font
 					(size 1 1)
@@ -867,7 +819,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "Q1"
-			(at 0 -4.65 270)
+			(at -1.6 1.3 0)
 			(layer "F.SilkS")
 			(uuid "0ca33220-8819-4c0c-8d57-e37b4ed3219e")
 			(effects
@@ -914,7 +866,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5087b9a0-2d28-48a6-9e47-19be33d4244f")
+			(uuid "55a2d7bd-da4b-41b3-a8ca-c5ebeb9dc9a3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -926,7 +878,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "55e12d6b-2a7d-47ce-9595-8d780c6248cb")
+			(uuid "de674d01-4f7f-4039-9c7c-9b6774324213")
 			(effects
 				(font
 					(size 1 1)
@@ -939,7 +891,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b14cb87e-4f07-4ad9-8608-dfe44be805ee")
+			(uuid "fca45cab-f575-4208-8fad-649c3db4548b")
 			(effects
 				(font
 					(size 1 1)
@@ -2440,34 +2392,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80a7cb3d-ad52-4039-9eb2-f554ef75fa13")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15KΩ (1502) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a6fc08bd-91e2-483e-835e-31361317244f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8ed28ce-0d05-4d35-a71c-473c4d7f7360")
+			(uuid "14b4d377-1907-49eb-836e-099303fc23a0")
 			(effects
 				(font
 					(size 1 1)
@@ -2475,12 +2404,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f3a8b1c2-ec5a-4b51-80de-f5df6aee2d85")
+			(uuid "88785733-ca26-499f-8114-de8404a84208")
 			(effects
 				(font
 					(size 1 1)
@@ -2520,30 +2448,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0bc830c9-9ef6-4f07-bf55-3f2ef4f4acbb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "88785733-ca26-499f-8114-de8404a84208")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "14b4d377-1907-49eb-836e-099303fc23a0")
 			(effects
 				(font
 					(size 1 1)
@@ -3059,7 +2963,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "Q2"
-			(at 0 -4.65 270)
+			(at -1.6 1.2 0)
 			(layer "F.SilkS")
 			(uuid "37491bb4-9438-4386-b3ae-47fac9337251")
 			(effects
@@ -3345,34 +3249,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e2d52439-7cdb-4acb-9dae-153ce02f15f6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15KΩ (1502) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "24bbfe18-b6ca-42f8-a03c-4c0d64c64cd5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3d0c562d-805d-4fed-b7ba-03d0903fef0e")
+			(uuid "87dfd4ef-cf45-4924-a226-a41792dd0cec")
 			(effects
 				(font
 					(size 1 1)
@@ -3380,12 +3261,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7e5b8849-d390-439c-8e56-8295f807b2c0")
+			(uuid "261f816e-5996-4c25-a506-7edaa8e3f0bc")
 			(effects
 				(font
 					(size 1 1)
@@ -3425,30 +3305,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cd30bc30-1811-401b-9cec-6de2ba63f978")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "261f816e-5996-4c25-a506-7edaa8e3f0bc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "87dfd4ef-cf45-4924-a226-a41792dd0cec")
 			(effects
 				(font
 					(size 1 1)
@@ -3896,34 +3752,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "85334e0c-be23-49bd-9b3c-1687312035ac")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15KΩ (1502) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d65b621d-f34e-409d-bc7c-c2883995c60d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ebcc3020-43f0-4373-b051-c53439f5316d")
+			(uuid "01edf6f3-b8ab-40be-bf8d-f089d946650e")
 			(effects
 				(font
 					(size 1 1)
@@ -3931,12 +3764,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c5390cc-cefe-4352-8701-4227342c3ec7")
+			(uuid "d11c2454-c61c-40f1-b8f0-ca1822e7c5f9")
 			(effects
 				(font
 					(size 1 1)
@@ -3976,30 +3808,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c8f76147-fa39-4791-874a-3a56a2de243c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d11c2454-c61c-40f1-b8f0-ca1822e7c5f9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "01edf6f3-b8ab-40be-bf8d-f089d946650e")
 			(effects
 				(font
 					(size 1 1)
@@ -4140,7 +3948,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "Q4"
-			(at 0 -4.65 270)
+			(at -1.6 1.5 0)
 			(layer "F.SilkS")
 			(uuid "e9a17225-20fe-4e59-8ce7-bd95a8102e15")
 			(effects
@@ -4879,34 +4687,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "74d4b841-cb65-4299-8d80-c192a37e9b99")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15KΩ (1502) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1dd518f9-6b7c-417a-8482-a1e92bf85bbd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "73414ea7-a1e0-462d-91c0-47c31f8b198b")
+			(uuid "1d670ffc-4698-45d0-8311-49f5fde807df")
 			(effects
 				(font
 					(size 1 1)
@@ -4914,12 +4699,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "215a0840-4113-4cd5-9383-cd333a919b97")
+			(uuid "c224eb07-5eb4-4a44-91bb-f518d89d43c7")
 			(effects
 				(font
 					(size 1 1)
@@ -4959,30 +4743,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c4279b8-eb06-4c19-96df-887a5d249135")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c224eb07-5eb4-4a44-91bb-f518d89d43c7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1d670ffc-4698-45d0-8311-49f5fde807df")
 			(effects
 				(font
 					(size 1 1)
@@ -5448,34 +5208,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "55efd176-b985-44bd-9111-308f1fab8383")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15KΩ (1502) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "269d0484-4b41-4596-9ea9-225726e05621")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f391a02d-098f-47ce-82eb-4b61fc2063d5")
+			(uuid "c9bead5d-4294-4e0e-9173-27596bfd8831")
 			(effects
 				(font
 					(size 1 1)
@@ -5483,12 +5220,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0735bd1b-47d1-4efa-ae1c-a29383904daf")
+			(uuid "7754061a-8eb0-4b87-b1dd-b10f3b177e3f")
 			(effects
 				(font
 					(size 1 1)
@@ -5528,30 +5264,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5e065626-c261-4ead-8e31-f959ff6fb636")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7754061a-8eb0-4b87-b1dd-b10f3b177e3f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c9bead5d-4294-4e0e-9173-27596bfd8831")
 			(effects
 				(font
 					(size 1 1)
@@ -5715,34 +5427,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_47KR-4702-1_C25792.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "03640a24-66ca-4e7b-8e6d-87c1b58064f8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "47KΩ (4702) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bfad41b3-a9fd-4a5e-a944-3f3662acad61")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "07706069-1bfa-4e77-a102-19a9afdf6787")
+			(uuid "8a59f876-aefa-4a5b-98c9-a6416cbf3e72")
 			(effects
 				(font
 					(size 1 1)
@@ -5750,12 +5439,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4702TCE"
+		(property "Description" "100R ±1% 0402 (LED current, red)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ead84848-56b3-4634-a967-cdbc2cbf8ef7")
+			(uuid "82169c4c-cc8f-4743-9578-a44f873a7d0c")
 			(effects
 				(font
 					(size 1 1)
@@ -5795,30 +5483,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1279b7f9-c64d-4182-a647-1f78c9a07e02")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "100R ±1% 0402 (LED current, red)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "82169c4c-cc8f-4743-9578-a44f873a7d0c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8a59f876-aefa-4a5b-98c9-a6416cbf3e72")
 			(effects
 				(font
 					(size 1 1)
@@ -6154,7 +5818,7 @@
 			(scale 1 1)
 		)
 		(property "Reference" "Q3"
-			(at 0 -4.65 270)
+			(at -1.6 1.4 0)
 			(layer "F.SilkS")
 			(uuid "1db07542-fa5b-4695-853b-24e9aa0c6c31")
 			(effects
@@ -6594,34 +6258,11 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c5a3f23c-cf30-4159-b1dc-6e64760e8b55")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15KΩ (1502) ±1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c3950c96-0e4f-4a9a-8ac1-d2ca35cba90a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08703105-1f45-497a-9776-1952cfef1bff")
+			(uuid "86d518bc-9c61-47d0-802d-039b881d3a92")
 			(effects
 				(font
 					(size 1 1)
@@ -6629,12 +6270,11 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 0 0 180)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5393b933-8d18-4bd4-8cd3-6100804563a5")
+			(uuid "1f8f5be1-b96a-4c9c-a1d5-5345d28b121a")
 			(effects
 				(font
 					(size 1 1)
@@ -6674,30 +6314,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e7c603a2-0d72-4218-8ac0-34bb176adadd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1f8f5be1-b96a-4c9c-a1d5-5345d28b121a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "86d518bc-9c61-47d0-802d-039b881d3a92")
 			(effects
 				(font
 					(size 1 1)
