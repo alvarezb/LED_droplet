@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261025)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "f89e7577-b9ae-4f67-a197-60eee4caebd9")
 	(paper "A4")
 	(lib_symbols
@@ -1629,6 +1629,7 @@
 					)
 				)
 			)
+			(symbol "0402WGF1502TCE_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:0402WGF4702TCE"
@@ -1783,6 +1784,7 @@
 					)
 				)
 			)
+			(symbol "0402WGF4702TCE_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:1N5819WS"
@@ -1962,6 +1964,7 @@
 					)
 				)
 			)
+			(symbol "1N5819WS_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:CL05A475MP5NRNC"
@@ -2153,6 +2156,7 @@
 					)
 				)
 			)
+			(symbol "CL05A475MP5NRNC_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:HL-5050RGBW-S1-A27"
@@ -2467,6 +2471,7 @@
 					)
 				)
 			)
+			(symbol "HL-5050RGBW-S1-A27_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:MPL2012S4R7MHT"
@@ -2658,6 +2663,7 @@
 					)
 				)
 			)
+			(symbol "MPL2012S4R7MHT_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:MT3540-F23"
@@ -2877,6 +2883,7 @@
 					)
 				)
 			)
+			(symbol "MT3540-F23_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "easyeda2kicad:SI1308EDL"
@@ -3204,6 +3211,7 @@
 					)
 				)
 			)
+			(symbol "SI1308EDL_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
@@ -4543,7 +4551,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF1502TCE"
+		(property "Value" "51R"
 			(at 243.84 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4573,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4576,7 +4584,7 @@
 				)
 			)
 		)
-		(property "Description" "15KΩ (1502) ±1%"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4587,7 +4595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4598,7 +4606,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 243.84 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4609,7 +4617,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25756"
+		(property "LCSC Part" "C25125"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4664,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF1502TCE"
+		(property "Value" "51R"
 			(at 243.84 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4678,7 +4686,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 243.84 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4689,7 +4697,7 @@
 				)
 			)
 		)
-		(property "Description" "15KΩ (1502) ±1%"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4700,7 +4708,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4711,7 +4719,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 243.84 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4722,7 +4730,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25756"
+		(property "LCSC Part" "C25125"
 			(at 243.84 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5114,7 +5122,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF1502TCE"
+		(property "Value" "51R"
 			(at 243.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5136,7 +5144,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 243.84 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5147,7 +5155,7 @@
 				)
 			)
 		)
-		(property "Description" "15KΩ (1502) ±1%"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 243.84 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5158,7 +5166,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5169,7 +5177,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 243.84 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5180,7 +5188,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25756"
+		(property "LCSC Part" "C25125"
 			(at 243.84 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5952,7 +5960,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF1502TCE"
+		(property "Value" "51R"
 			(at 243.84 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5974,7 +5982,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 243.84 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5985,7 +5993,7 @@
 				)
 			)
 		)
-		(property "Description" "15KΩ (1502) ±1%"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5996,7 +6004,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6007,7 +6015,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 243.84 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6018,7 +6026,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25756"
+		(property "LCSC Part" "C25125"
 			(at 243.84 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6222,7 +6230,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF4702TCE"
+		(property "Value" "100R"
 			(at 243.84 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6244,7 +6252,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_47KR-4702-1_C25792.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 243.84 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6255,7 +6263,7 @@
 				)
 			)
 		)
-		(property "Description" "47KΩ (4702) ±1%"
+		(property "Description" "100R ±1% 0402 (LED current, red)"
 			(at 243.84 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6266,7 +6274,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6277,7 +6285,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4702TCE"
+		(property "MPN" "0402WGF1000TCE"
 			(at 243.84 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6288,7 +6296,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25792"
+		(property "LCSC Part" "C25076"
 			(at 243.84 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6448,7 +6456,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF1502TCE"
+		(property "Value" "51R"
 			(at 243.84 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6470,7 +6478,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 243.84 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6481,7 +6489,7 @@
 				)
 			)
 		)
-		(property "Description" "15KΩ (1502) ±1%"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 243.84 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6492,7 +6500,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6503,7 +6511,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 243.84 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6514,7 +6522,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25756"
+		(property "LCSC Part" "C25125"
 			(at 243.84 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7008,7 +7016,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF1502TCE"
+		(property "Value" "51R"
 			(at 243.84 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7030,7 +7038,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_15KR-1502-1_C25756.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
 			(at 243.84 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7041,7 +7049,7 @@
 				)
 			)
 		)
-		(property "Description" "15KΩ (1502) ±1%"
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
 			(at 243.84 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7052,7 +7060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7063,7 +7071,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1502TCE"
+		(property "MPN" "0402WGF510JTCE"
 			(at 243.84 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7074,7 +7082,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25756"
+		(property "LCSC Part" "C25125"
 			(at 243.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8924,7 +8932,7 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF4702TCE"
+		(property "Value" "100R"
 			(at 243.84 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8946,7 +8954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_47KR-4702-1_C25792.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 243.84 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8957,7 +8965,7 @@
 				)
 			)
 		)
-		(property "Description" "47KΩ (4702) ±1%"
+		(property "Description" "100R ±1% 0402 (LED current, red)"
 			(at 243.84 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8968,7 +8976,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 243.84 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8979,7 +8987,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF4702TCE"
+		(property "MPN" "0402WGF1000TCE"
 			(at 243.84 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8990,7 +8998,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25792"
+		(property "LCSC Part" "C25076"
 			(at 243.84 69.85 0)
 			(hide yes)
 			(show_name no)
