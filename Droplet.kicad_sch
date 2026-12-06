@@ -5429,7 +5429,7 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_2")
+		(lib_name "R_Small_1")
 		(lib_id "Device:R_Small")
 		(at 243.84 36.83 90)
 		(unit 1)
@@ -5439,9 +5439,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1796a56e-c604-4772-b30a-d9792dbd495e")
+		(uuid "12b2d423-b0fe-4e2f-ab4b-6e8f56c0ae6e")
 		(property "Reference" "R6"
-			(at 243.84 34.925 0)
+			(at 243.84 35.179 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -5451,7 +5451,7 @@
 			)
 		)
 		(property "Value" "51R"
-			(at 243.84 38.735 0)
+			(at 243.84 38.481 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -5497,10 +5497,10 @@
 			(do_not_autoplace yes)
 		)
 		(pin "1"
-			(uuid "a4a6f3d1-17f2-4733-9a31-983e83521630")
+			(uuid "c67bed56-e3b4-401e-80ab-bf709bef41c6")
 		)
 		(pin "2"
-			(uuid "57707520-6ab8-411e-b332-45a2c80856ab")
+			(uuid "eedc47b3-06c8-49cf-a9d2-56bb7110cd1f")
 		)
 		(instances
 			(project "Droplet"
@@ -5857,89 +5857,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_3")
-		(lib_id "Device:R_Small")
-		(at 243.84 41.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2138c9c6-07c1-4d94-8240-e2893872027a")
-		(property "Reference" "R5"
-			(at 243.84 40.005 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "51R"
-			(at 243.84 43.815 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 243.84 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 243.84 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "MPN" "0402WGF510JTCE"
-			(at 243.84 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part" "C25125"
-			(at 243.84 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "1"
-			(uuid "0a166531-5f78-4450-bad3-343b4b326469")
-		)
-		(pin "2"
-			(uuid "bfdc7012-9533-4fbb-aec5-e75cca4835d4")
-		)
-		(instances
-			(project "Droplet"
-				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:CL05A475MP5NRNC")
 		(at 30.48 125.73 270)
 		(unit 1)
@@ -6173,9 +6090,9 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_4")
+		(lib_name "R_Small_7")
 		(lib_id "Device:R_Small")
-		(at 243.84 46.99 90)
+		(at 243.84 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6183,9 +6100,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2b07fe26-a927-40ca-9db4-a901a9c005e1")
-		(property "Reference" "R4"
-			(at 243.84 45.085 0)
+		(uuid "26ff4320-f667-4d08-820c-dc1b28b50131")
+		(property "Reference" "R1"
+			(at 243.84 69.469 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6195,7 +6112,7 @@
 			)
 		)
 		(property "Value" "51R"
-			(at 243.84 48.895 0)
+			(at 243.84 72.771 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6205,51 +6122,51 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 46.99 0)
+			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 243.84 46.99 0)
+			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 243.84 46.99 0)
+			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF510JTCE"
-			(at 243.84 46.99 0)
+			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "LCSC Part" "C25125"
-			(at 243.84 46.99 0)
+			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 46.99 0)
+			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(pin "1"
-			(uuid "d20a70f6-c907-4834-9e0c-452175a6c7d9")
+			(uuid "8f465713-4844-444d-b3fd-02eaf231dec9")
 		)
 		(pin "2"
-			(uuid "8b05d013-cddd-4dbf-970d-9b1313884837")
+			(uuid "bbdfa692-dcf5-4bb8-8971-be60c752891c")
 		)
 		(instances
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R4")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6492,6 +6409,89 @@
 		)
 	)
 	(symbol
+		(lib_name "R_Small_8")
+		(lib_id "Device:R_Small")
+		(at 243.84 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "323e2d55-ea61-4e08-9de4-ade310dacb41")
+		(property "Reference" "R7"
+			(at 243.84 74.549 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 243.84 77.851 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0402"
+			(at 243.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
+			(at 243.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Description" "100R ±1% 0402 (LED current, red)"
+			(at 243.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 243.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC Part" "C25076"
+			(at 243.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 243.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "2e89d135-d4fd-4a17-90de-806cecb64e27")
+		)
+		(pin "2"
+			(uuid "271cc6ef-f882-4cec-ba20-60d9c202121b")
+		)
+		(instances
+			(project "Droplet"
+				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SparkFun-PowerSymbol:VBATT")
 		(at 99.06 48.26 0)
 		(unit 1)
@@ -6564,89 +6564,6 @@
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "R_Small_6")
-		(lib_id "Device:R_Small")
-		(at 243.84 60.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "37874859-8337-4dd1-b6af-3492bd66b14e")
-		(property "Reference" "R3"
-			(at 243.84 59.055 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "51R"
-			(at 243.84 62.865 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 243.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 243.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "MPN" "0402WGF510JTCE"
-			(at 243.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part" "C25125"
-			(at 243.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "1"
-			(uuid "8932d920-5bbe-45bb-a9ad-48955e14aaaa")
-		)
-		(pin "2"
-			(uuid "c7156cf4-0b79-4dee-8e5f-c8c0d540cdf6")
-		)
-		(instances
-			(project "Droplet"
-				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -7101,6 +7018,89 @@
 		)
 	)
 	(symbol
+		(lib_name "R_Small_3")
+		(lib_id "Device:R_Small")
+		(at 243.84 46.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57dc7104-f633-4f27-8f63-b137317be180")
+		(property "Reference" "R4"
+			(at 243.84 45.339 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "51R"
+			(at 243.84 48.641 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0402"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "0402WGF510JTCE"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC Part" "C25125"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 243.84 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "e2af03b0-ef91-4659-8c48-3f2c031a6962")
+		)
+		(pin "2"
+			(uuid "b6a3a182-e4f3-438c-862d-6a71663e6bd2")
+		)
+		(instances
+			(project "Droplet"
+				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:MT3540-F23")
 		(at 73.66 55.88 0)
 		(unit 1)
@@ -7548,6 +7548,89 @@
 		)
 	)
 	(symbol
+		(lib_name "R_Small_2")
+		(lib_id "Device:R_Small")
+		(at 243.84 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c362a2e-8db5-421f-970a-031606aab63c")
+		(property "Reference" "R5"
+			(at 243.84 40.259 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "51R"
+			(at 243.84 43.561 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0402"
+			(at 243.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
+			(at 243.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
+			(at 243.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "0402WGF510JTCE"
+			(at 243.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC Part" "C25125"
+			(at 243.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 243.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "14804259-dee0-4d91-a0a4-b84d21f16351")
+		)
+		(pin "2"
+			(uuid "265cac70-f4e9-4512-84cd-e930ae8e2480")
+		)
+		(instances
+			(project "Droplet"
+				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:HL-5050RGBW-S1-A27")
 		(at 254 68.58 0)
 		(unit 1)
@@ -7658,9 +7741,9 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_7")
+		(lib_name "R_Small_5")
 		(lib_id "Device:R_Small")
-		(at 243.84 66.04 90)
+		(at 243.84 60.96 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7668,9 +7751,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a18804c5-1853-4d42-8bfe-f69549f1b9d0")
-		(property "Reference" "R2"
-			(at 243.84 64.135 0)
+		(uuid "a41a66f7-cb52-4291-b84f-7f2603de6855")
+		(property "Reference" "R3"
+			(at 243.84 59.309 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -7680,7 +7763,7 @@
 			)
 		)
 		(property "Value" "51R"
-			(at 243.84 67.945 0)
+			(at 243.84 62.611 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -7690,51 +7773,51 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 66.04 0)
+			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 243.84 66.04 0)
+			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 243.84 66.04 0)
+			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "MPN" "0402WGF510JTCE"
-			(at 243.84 66.04 0)
+			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "LCSC Part" "C25125"
-			(at 243.84 66.04 0)
+			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 66.04 0)
+			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(pin "1"
-			(uuid "1baf97c1-e171-4532-ab53-402a88aaa0ef")
+			(uuid "f505a613-041b-422e-8b47-08da12817d45")
 		)
 		(pin "2"
-			(uuid "3df96fd8-5720-4f4a-94f6-2fc81c4e6ccd")
+			(uuid "8103262f-c321-4eb5-a470-53d4b1e788da")
 		)
 		(instances
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8100,89 +8183,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_5")
-		(lib_id "Device:R_Small")
-		(at 243.84 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b1c709de-a8f1-44a6-b754-c23e75b74791")
-		(property "Reference" "R8"
-			(at 243.84 50.165 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 243.84 53.975 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Description" "100R ±1% 0402 (LED current, red)"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "MPN" "0402WGF1000TCE"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part" "C25076"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "1"
-			(uuid "548626e0-2dca-4777-92f1-37326f116d2d")
-		)
-		(pin "2"
-			(uuid "ce9ad4a6-214c-4ff6-951c-81405e5e3c74")
-		)
-		(instances
-			(project "Droplet"
-				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 148.59 118.11 0)
 		(mirror y)
@@ -8456,9 +8456,9 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_8")
+		(lib_name "R_Small_6")
 		(lib_id "Device:R_Small")
-		(at 243.84 76.2 90)
+		(at 243.84 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8466,9 +8466,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ce80c7e9-15a3-46b4-aed6-3bb62ea05de2")
-		(property "Reference" "R7"
-			(at 243.84 74.295 0)
+		(uuid "d80592c8-b8fa-4fc5-8832-5610567c7eec")
+		(property "Reference" "R2"
+			(at 243.84 64.389 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8477,8 +8477,8 @@
 				)
 			)
 		)
-		(property "Value" "100R"
-			(at 243.84 78.105 0)
+		(property "Value" "51R"
+			(at 243.84 67.691 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -8488,51 +8488,51 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 76.2 0)
+			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
-			(at 243.84 76.2 0)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
+			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "Description" "100R ±1% 0402 (LED current, red)"
-			(at 243.84 76.2 0)
+		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
+			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "MPN" "0402WGF1000TCE"
-			(at 243.84 76.2 0)
+		(property "MPN" "0402WGF510JTCE"
+			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC Part" "C25076"
-			(at 243.84 76.2 0)
+		(property "LCSC Part" "C25125"
+			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 76.2 0)
+			(at 243.84 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(pin "1"
-			(uuid "2a73eb5e-7646-4e7f-b915-2a0f9ed77d5c")
+			(uuid "87084fab-0f0b-49ab-85b4-90eaf4aeb558")
 		)
 		(pin "2"
-			(uuid "ebfadb82-c5df-4465-90c0-2f524165c962")
+			(uuid "5b31e15c-56b0-40a6-8bd9-3653f2317eb5")
 		)
 		(instances
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R7")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -9006,104 +9006,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_1")
-		(lib_id "Device:R_Small")
-		(at 243.84 71.12 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2f3f536-40df-4a45-89b7-86b1e8a522cc")
-		(property "Reference" "R1"
-			(at 243.84 69.215 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "51R"
-			(at 243.84 73.025 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:R0402"
-			(at 243.84 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25125.html"
-			(at 243.84 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "51R ±1% 0402 (LED current, G/B/W)"
-			(at 243.84 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF510JTCE"
-			(at 243.84 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "LCSC Part" "C25125"
-			(at 243.84 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 243.84 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "2"
-			(uuid "83ffb488-367c-413f-afb0-df796c070323")
-		)
-		(pin "1"
-			(uuid "de57ed96-be3a-44ca-bcdf-3fa6efef61e6")
-		)
-		(instances
-			(project "Droplet"
-				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 153.67 118.11 0)
 		(unit 1)
@@ -9533,6 +9435,89 @@
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
 					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R_Small_4")
+		(lib_id "Device:R_Small")
+		(at 243.84 52.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3dd3530-bad6-4bdd-9f15-91a184d99846")
+		(property "Reference" "R8"
+			(at 243.84 50.419 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 243.84 53.721 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0402"
+			(at 243.84 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
+			(at 243.84 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Description" "100R ±1% 0402 (LED current, red)"
+			(at 243.84 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 243.84 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC Part" "C25076"
+			(at 243.84 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 243.84 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "6740d0b6-660d-4c1c-8c8e-ef813ebaba0e")
+		)
+		(pin "2"
+			(uuid "c49cbd2f-e623-432a-ae8b-8ad64377f3a9")
+		)
+		(instances
+			(project "Droplet"
+				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
+					(reference "R8")
 					(unit 1)
 				)
 			)
