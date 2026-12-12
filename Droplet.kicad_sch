@@ -7140,7 +7140,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D6.0mm"
+		(property "Footprint" "Droplet:TestPoint_Pad_D6.0mm"
 			(at 158.75 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7499,7 +7499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D6.0mm"
+		(property "Footprint" "Droplet:TestPoint_Pad_D6.0mm"
 			(at 143.51 118.11 0)
 			(hide yes)
 			(show_name no)
