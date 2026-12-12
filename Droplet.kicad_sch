@@ -6245,7 +6245,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 43.18 44.45 0)
+			(at 40.64 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6561,7 +6561,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 148.59 119.38 0)
+			(at 148.59 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
