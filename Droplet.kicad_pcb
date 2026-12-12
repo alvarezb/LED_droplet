@@ -6737,7 +6737,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_D6.0mm"
+	(footprint "Droplet:TestPoint_Pad_D6.0mm"
 		(layer "B.Cu")
 		(uuid "2fa86bd0-4284-4e5e-91fc-9c4ff47775dc")
 		(transform
@@ -6745,8 +6745,8 @@
 			(rotate 180)
 			(scale 1 1)
 		)
-		(descr "SMD pad as test Point, diameter 4.0mm")
-		(tags "test point SMD pad")
+		(descr "SMD pad as test point / battery contact, diameter 6.0mm")
+		(tags "test point SMD pad battery contact")
 		(property "Reference" "TP1"
 			(at 0 4.191 0)
 			(layer "B.SilkS")
@@ -6810,34 +6810,34 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_bom dnp)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
-			(end 3.25 0)
+			(end -3.25 0)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(fill no)
 			(layer "B.SilkS")
-			(uuid "64cdaa51-6f1e-4f69-8b0a-4172b79095f0")
+			(uuid "2edf66bb-12a9-4404-84b7-3f126e369bbe")
 		)
 		(fp_circle
 			(center 0 0)
-			(end 3.5 0)
+			(end -3.5 0)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "B.CrtYd")
-			(uuid "b7060f8b-d6db-4d56-abf2-14de63e3b931")
+			(uuid "081eff86-5f76-4de5-8239-4fc963b50e91")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 4.191 0)
+			(at 0 -4.191 180)
 			(layer "B.Fab")
-			(uuid "1e18d439-0cac-4382-8282-f93a3234957c")
+			(uuid "6864759a-809a-4073-8a79-6c0aa7df4c06")
 			(effects
 				(font
 					(size 1 1)
@@ -6847,13 +6847,11 @@
 			)
 		)
 		(pad "1" smd circle
-			(at 0 0 180)
+			(at 0 0)
 			(size 6 6)
 			(layers "B.Cu" "B.Mask")
 			(net "VBATT")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "cafba646-c618-453c-969e-e5551d470062")
+			(uuid "08ca58ee-aeba-4ae2-bd32-bb882237a3c7")
 		)
 		(embedded_fonts no)
 	)
@@ -6977,7 +6975,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_Pad_D6.0mm"
+	(footprint "Droplet:TestPoint_Pad_D6.0mm"
 		(layer "B.Cu")
 		(uuid "f5cf0aef-fe27-4d45-bc12-ee678e634493")
 		(transform
@@ -6985,8 +6983,8 @@
 			(rotate 180)
 			(scale 1 1)
 		)
-		(descr "SMD pad as test Point, diameter 4.0mm")
-		(tags "test point SMD pad")
+		(descr "SMD pad as test point / battery contact, diameter 6.0mm")
+		(tags "test point SMD pad battery contact")
 		(property "Reference" "TP2"
 			(at 0 4.191 0)
 			(layer "B.SilkS")
@@ -7050,34 +7048,34 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_bom dnp)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
-			(end 3.25 0)
+			(end -3.25 0)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(fill no)
 			(layer "B.SilkS")
-			(uuid "a3ba19f2-c437-42c5-ae94-2b580ac62468")
+			(uuid "626e7e76-c7bd-4610-a27c-9d5834490d1f")
 		)
 		(fp_circle
 			(center 0 0)
-			(end 3.5 0)
+			(end -3.5 0)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "B.CrtYd")
-			(uuid "e554d2fb-1ffe-45fa-af20-4f4804e19cb7")
+			(uuid "529ae870-7a40-4f34-9254-e1b09b07ec9b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 4.191 0)
+			(at 0 -4.191 180)
 			(layer "B.Fab")
-			(uuid "090d2c31-ef20-49b9-9cbd-87fd5aa6b54e")
+			(uuid "118c74ae-4e14-4486-9a58-7836ce4d6486")
 			(effects
 				(font
 					(size 1 1)
@@ -7087,13 +7085,11 @@
 			)
 		)
 		(pad "1" smd circle
-			(at 0 0 180)
+			(at 0 0)
 			(size 6 6)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "d2ef017a-2417-440f-8425-6575adb1d3b5")
+			(uuid "236b2acc-2ea9-4d70-a679-b7cb8333165f")
 		)
 		(embedded_fonts no)
 	)
