@@ -7151,32 +7151,6 @@
 		(layer "Edge.Cuts")
 		(uuid "2becdd9e-c106-45e7-b915-4df4831d7972")
 	)
-	(gr_text "2"
-		(at 107.8 91.7 0)
-		(layer "F.SilkS")
-		(uuid "82f2c906-6d62-4906-a97d-85b82e790dc3")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15625)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "Alvarez"
-		(at 99.6 92.4 0)
-		(layer "F.SilkS")
-		(uuid "b9fb33de-963c-4cc4-a963-166a6878b761")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.1875)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "+"
 		(at 127.6 93.7 0)
 		(layer "F.SilkS")
@@ -7240,6 +7214,19 @@
 				(bold yes)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Alvarez^{2}"
+		(at 104 89.5 0)
+		(layer "B.SilkS")
+		(uuid "b9fb33de-963c-4cc4-a963-166a6878b761")
+		(effects
+			(font
+				(size 4.2 4.2)
+				(thickness 0.55)
+				(bold yes)
+			)
+			(justify mirror)
 		)
 	)
 	(segment
