@@ -25,7 +25,7 @@
 		(uuid "6b0d2f4e-1c1a-4d1e-9a1e-0f6a1d2b0003")
 		(effects (font (size 1.27 1.27) (thickness 0.15)))
 	)
-	(property "Description" "SMD pad as test point / battery contact, diameter 6.0mm"
+	(property "Description" "test point"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
