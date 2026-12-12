@@ -1,74 +1,26 @@
 ** Drc report for Droplet.kicad_pcb **
-** Created on 2026-12-12T15:59:46 **
+** Created on 2026-12-12T17:05:44 **
 ** Report includes: Errors, Warnings **
 
-** Found 34 DRC violations **
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
+** Found 18 DRC violations **
+[lib_footprint_mismatch]: Footprint 'LED-SMD_8P-L5.0-W5.0-P1.20_HL-5050RGBW-S1-A27' does not match copy in library 'easyeda2kicad'
     Local override; warning
     @(77.7400 mm, 87.2000 mm): Footprint D2
-[lib_footprint_issues]: Footprint 'TestPoint_Pad_D6.0mm' not found in library 'TestPoint'
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D6.0mm' does not match copy in library 'Droplet'
     Local override; warning
     @(78.5000 mm, 89.5000 mm): Footprint TP1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(81.7400 mm, 87.8000 mm): Footprint R2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(81.7400 mm, 89.0000 mm): Footprint R3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(81.7400 mm, 85.4000 mm): Footprint R7
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(81.7400 mm, 86.6000 mm): Footprint R1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(96.4000 mm, 90.8000 mm): Footprint C5
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(99.8000 mm, 88.6000 mm): Footprint Q1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(102.4500 mm, 88.6000 mm): Footprint Q2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(105.6000 mm, 88.6000 mm): Footprint Q3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(108.2500 mm, 88.6000 mm): Footprint Q4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
+[lib_footprint_mismatch]: Footprint 'SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR' does not match copy in library 'easyeda2kicad'
     Local override; warning
     @(113.0000 mm, 88.9000 mm): Footprint U3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
+[lib_footprint_mismatch]: Footprint 'SOD-323_L1.8-W1.3-LS2.5-RD' does not match copy in library 'easyeda2kicad'
     Local override; warning
     @(115.6000 mm, 89.4000 mm): Footprint D3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(117.5000 mm, 90.5000 mm): Footprint C4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(117.9000 mm, 87.7000 mm): Footprint L1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(117.9000 mm, 89.1000 mm): Footprint C3
-[lib_footprint_issues]: Footprint 'TestPoint_Pad_D6.0mm' not found in library 'TestPoint'
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D6.0mm' does not match copy in library 'Droplet'
     Local override; warning
     @(129.4000 mm, 89.5000 mm): Footprint TP2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
+[lib_footprint_mismatch]: Footprint 'LED-SMD_8P-L5.0-W5.0-P1.20_HL-5050RGBW-S1-A27' does not match copy in library 'easyeda2kicad'
     Local override; warning
     @(129.7000 mm, 89.5000 mm): Footprint D1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(133.7000 mm, 87.7000 mm): Footprint R8
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(133.7000 mm, 88.9000 mm): Footprint R4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(133.7000 mm, 90.1000 mm): Footprint R5
-[lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
-    Local override; warning
-    @(133.7000 mm, 91.3000 mm): Footprint R6
 [lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
     Local override; warning
     @(131.1750 mm, 94.8000 mm): Footprint J1
