@@ -1,16 +1,8 @@
 ** Drc report for Droplet.kicad_pcb **
-** Created on 2026-12-12T15:56:56 **
+** Created on 2026-12-12T15:59:46 **
 ** Report includes: Errors, Warnings **
 
-** Found 36 DRC violations **
-[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4416 mm)
-    Rule: board setup constraints edge; error
-    @(129.5625 mm, 89.5000 mm): Arc on Edge.Cuts
-    @(125.6000 mm, 94.0000 mm): Pad 1 [VBATT] of TP3 on B.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(139.4000 mm, 79.0000 mm): Zone [/VREG] on F.Cu, priority 0
-    @(111.0000 mm, 88.6100 mm): Pad 1 [/VREG] of R9 on F.Cu
+** Found 34 DRC violations **
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
     @(77.7400 mm, 87.2000 mm): Footprint D2
