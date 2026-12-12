@@ -7216,14 +7216,27 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "Alvarez^{2}"
-		(at 104 89.5 0)
+	(gr_text "2"
+		(at 92 88.2 0)
+		(layer "B.SilkS")
+		(uuid "a7358761-970f-490a-a611-227297e53bb7")
+		(effects
+			(font
+				(size 2.5 2.5)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Alvarez"
+		(at 105.4 89.5 0)
 		(layer "B.SilkS")
 		(uuid "b9fb33de-963c-4cc4-a963-166a6878b761")
 		(effects
 			(font
-				(size 4.2 4.2)
-				(thickness 0.55)
+				(size 4.5 4.5)
+				(thickness 0.9)
 				(bold yes)
 			)
 			(justify mirror)
