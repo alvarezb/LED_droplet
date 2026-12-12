@@ -7121,7 +7121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b07d42a0-0e09-4fea-9a41-559453d65cc0")
-		(property "Reference" "Q3"
+		(property "Reference" "Q4"
 			(at 173.99 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7222,7 +7222,7 @@
 		(instances
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "Q3")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -7780,7 +7780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd028ce7-d69f-4dd0-992e-bc9242ecefd1")
-		(property "Reference" "Q4"
+		(property "Reference" "Q3"
 			(at 193.04 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7881,7 +7881,7 @@
 		(instances
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "Q4")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
