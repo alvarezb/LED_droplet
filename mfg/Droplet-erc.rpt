@@ -1,4 +1,4 @@
-ERC report (2026-12-12T15:51:24, Encoding UTF8)
+ERC report (2026-12-12T15:56:55, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -162,42 +162,42 @@ Report includes: Errors, Warnings
     @(153.67 mm, 118.11 mm): Symbol TP2 [TestPoint]
 [pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
     ; warning
-    @(162.56 mm, 45.72 mm): Symbol Q3 Pin 1 [G, Unspecified, Line]
+    @(162.56 mm, 45.72 mm): Symbol Q4 Pin 1 [G, Unspecified, Line]
     @(63.50 mm, 124.46 mm): Symbol U1 Pin 5 [PA2, Bidirectional, Line]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'easyeda2kicad'
     ; warning
-    @(168.91 mm, 46.99 mm): Symbol Q3 [SI1308EDL]
+    @(168.91 mm, 46.99 mm): Symbol Q4 [SI1308EDL]
 [footprint_link_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     ; warning
-    @(168.91 mm, 46.99 mm): Symbol Q3 [SI1308EDL]
+    @(168.91 mm, 46.99 mm): Symbol Q4 [SI1308EDL]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
-    @(172.72 mm, 40.64 mm): Symbol Q3 Pin 3 [D, Unspecified, Line]
+    @(172.72 mm, 40.64 mm): Symbol Q4 Pin 3 [D, Unspecified, Line]
     @(241.30 mm, 41.91 mm): Symbol R5 Pin 1 [Passive, Line]
 [pin_to_pin]: Pins of type Unspecified and Power input are connected
     ; warning
-    @(172.72 mm, 53.34 mm): Symbol Q3 Pin 2 [S, Unspecified, Line]
+    @(172.72 mm, 53.34 mm): Symbol Q4 Pin 2 [S, Unspecified, Line]
     @(172.72 mm, 53.34 mm): Symbol #PWR05 Pin 1 [Power input, Line]
 [pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
     ; warning
-    @(181.61 mm, 45.72 mm): Symbol Q4 Pin 1 [G, Unspecified, Line]
+    @(181.61 mm, 45.72 mm): Symbol Q3 Pin 1 [G, Unspecified, Line]
     @(63.50 mm, 129.54 mm): Symbol U1 Pin 2 [PA6, Bidirectional, Line]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'SparkFun-Capacitor'
     ; warning
     @(182.88 mm, 116.84 mm): Symbol C2 [C_Small]
 [lib_symbol_issues]: The current configuration does not include the symbol library 'easyeda2kicad'
     ; warning
-    @(187.96 mm, 46.99 mm): Symbol Q4 [SI1308EDL]
+    @(187.96 mm, 46.99 mm): Symbol Q3 [SI1308EDL]
 [footprint_link_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     ; warning
-    @(187.96 mm, 46.99 mm): Symbol Q4 [SI1308EDL]
+    @(187.96 mm, 46.99 mm): Symbol Q3 [SI1308EDL]
 [pin_to_pin]: Pins of type Unspecified and Passive are connected
     ; warning
-    @(191.77 mm, 40.64 mm): Symbol Q4 Pin 3 [D, Unspecified, Line]
+    @(191.77 mm, 40.64 mm): Symbol Q3 Pin 3 [D, Unspecified, Line]
     @(241.30 mm, 36.83 mm): Symbol R6 Pin 1 [Passive, Line]
 [pin_to_pin]: Pins of type Unspecified and Power input are connected
     ; warning
-    @(191.77 mm, 53.34 mm): Symbol Q4 Pin 2 [S, Unspecified, Line]
+    @(191.77 mm, 53.34 mm): Symbol Q3 Pin 2 [S, Unspecified, Line]
     @(191.77 mm, 53.34 mm): Symbol #PWR014 Pin 1 [Power input, Line]
 [footprint_link_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     ; warning

@@ -1,5 +1,5 @@
 ** Drc report for Droplet.kicad_pcb **
-** Created on 2026-12-12T15:51:25 **
+** Created on 2026-12-12T15:56:56 **
 ** Report includes: Errors, Warnings **
 
 ** Found 36 DRC violations **
@@ -40,10 +40,10 @@
     @(102.4500 mm, 88.6000 mm): Footprint Q2
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
-    @(105.6000 mm, 88.6000 mm): Footprint Q4
+    @(105.6000 mm, 88.6000 mm): Footprint Q3
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
-    @(108.2500 mm, 88.6000 mm): Footprint Q3
+    @(108.2500 mm, 88.6000 mm): Footprint Q4
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
     @(113.0000 mm, 88.9000 mm): Footprint U3
