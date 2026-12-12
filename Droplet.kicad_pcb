@@ -7217,26 +7217,26 @@
 		)
 	)
 	(gr_text "2"
-		(at 92 88.2 0)
+		(at 91.58 88.43 0)
 		(layer "B.SilkS")
 		(uuid "a7358761-970f-490a-a611-227297e53bb7")
 		(effects
 			(font
 				(size 2.5 2.5)
-				(thickness 0.5)
+				(thickness 0.625)
 				(bold yes)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "Alvarez"
-		(at 105.4 89.5 0)
+		(at 105.15 89.73 0)
 		(layer "B.SilkS")
 		(uuid "b9fb33de-963c-4cc4-a963-166a6878b761")
 		(effects
 			(font
 				(size 4.5 4.5)
-				(thickness 0.9)
+				(thickness 1.125)
 				(bold yes)
 			)
 			(justify mirror)
