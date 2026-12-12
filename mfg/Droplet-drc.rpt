@@ -1,76 +1,8 @@
 ** Drc report for Droplet.kicad_pcb **
-** Created on 2026-12-12T15:19:16 **
+** Created on 2026-12-12T15:44:47 **
 ** Report includes: Errors, Warnings **
 
-** Found 66 DRC violations **
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0466 mm)
-    Rule: netclass 'Default'; error
-    @(99.1500 mm, 89.4000 mm): Pad 1 [Net-(Q1-G)] of Q1 on F.Cu
-    @(99.8625 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0672 mm)
-    Rule: netclass 'Default'; error
-    @(99.1500 mm, 89.4000 mm): Pad 1 [Net-(Q1-G)] of Q1 on F.Cu
-    @(99.8625 mm, 90.0000 mm): Track [GND] on F.Cu, length 0.6364 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0672 mm)
-    Rule: netclass 'Default'; error
-    @(102.7125 mm, 89.5500 mm): Track [GND] on F.Cu, length 0.6364 mm
-    @(101.5500 mm, 89.4000 mm): Pad 1 [/PA1] of Q2 on F.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0466 mm)
-    Rule: netclass 'Default'; error
-    @(101.5500 mm, 89.4000 mm): Pad 1 [/PA1] of Q2 on F.Cu
-    @(102.2625 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0471 mm)
-    Rule: netclass 'Default'; error
-    @(102.3106 mm, 88.7138 mm): Track [/PA7] on F.Cu, length 2.4742 mm
-    @(102.2000 mm, 87.8000 mm): Pad 3 [/green] of Q2 on F.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0706 mm)
-    Rule: netclass 'Default'; error
-    @(102.8500 mm, 89.4000 mm): Pad 2 [GND] of Q2 on F.Cu
-    @(103.6000 mm, 88.2287 mm): Track [/white] on F.Cu, length 0.9713 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0500 mm)
-    Rule: netclass 'Default'; error
-    @(103.6000 mm, 89.2000 mm): Via [/white] on F.Cu - B.Cu
-    @(102.8500 mm, 89.4000 mm): Pad 2 [GND] of Q2 on F.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0466 mm)
-    Rule: netclass 'Default'; error
-    @(104.3500 mm, 89.4000 mm): Pad 1 [/PA6] of Q4 on F.Cu
-    @(105.0625 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0672 mm)
-    Rule: netclass 'Default'; error
-    @(104.3500 mm, 89.4000 mm): Pad 1 [/PA6] of Q4 on F.Cu
-    @(105.5125 mm, 89.5500 mm): Track [GND] on F.Cu, length 0.6364 mm
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.0808 mm)
-    Rule: netclass 'Default'; error
-    @(106.7500 mm, 89.4000 mm): Pad 1 [/PA2] of Q3 on F.Cu
-    @(107.5000 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation (netclass 'Default' clearance 0.1500 mm; actual 0.1014 mm)
-    Rule: netclass 'Default'; error
-    @(106.7500 mm, 89.4000 mm): Pad 1 [/PA2] of Q3 on F.Cu
-    @(107.9500 mm, 89.5500 mm): Track [GND] on F.Cu, length 0.6364 mm
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1966 mm)
-    Rule: board setup constraints hole; error
-    @(99.1500 mm, 89.4000 mm): Pad 1 [Net-(Q1-G)] of Q1 on F.Cu
-    @(99.8625 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1966 mm)
-    Rule: board setup constraints hole; error
-    @(101.5500 mm, 89.4000 mm): Pad 1 [/PA1] of Q2 on F.Cu
-    @(102.2625 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)
-    Rule: board setup constraints hole; error
-    @(102.8500 mm, 89.4000 mm): Pad 2 [GND] of Q2 on F.Cu
-    @(103.6000 mm, 89.2000 mm): Via [/white] on F.Cu - B.Cu
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)
-    Rule: board setup constraints hole; error
-    @(104.3500 mm, 89.4000 mm): Pad 1 [/PA6] of Q4 on F.Cu
-    @(103.6000 mm, 89.2000 mm): Via [/white] on F.Cu - B.Cu
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1966 mm)
-    Rule: board setup constraints hole; error
-    @(104.3500 mm, 89.4000 mm): Pad 1 [/PA6] of Q4 on F.Cu
-    @(105.0625 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2308 mm)
-    Rule: board setup constraints hole; error
-    @(106.7500 mm, 89.4000 mm): Pad 1 [/PA2] of Q3 on F.Cu
-    @(107.5000 mm, 90.0000 mm): Via [GND] on F.Cu - B.Cu
+** Found 46 DRC violations **
 [copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4416 mm)
     Rule: board setup constraints edge; error
     @(129.5625 mm, 89.5000 mm): Arc on Edge.Cuts
@@ -108,10 +40,10 @@
     @(102.2000 mm, 88.6000 mm): Footprint Q2
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
-    @(105.0000 mm, 88.6000 mm): Footprint Q4
+    @(105.4000 mm, 88.6000 mm): Footprint Q4
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
-    @(107.4000 mm, 88.6000 mm): Footprint Q3
+    @(107.8000 mm, 88.6000 mm): Footprint Q3
 [lib_footprint_issues]: The current configuration does not include the footprint library 'easyeda2kicad'
     Local override; warning
     @(113.0000 mm, 88.9000 mm): Footprint U3
@@ -158,24 +90,12 @@
     @(98.1000 mm, 89.2100 mm): Pad 1 [Net-(Q1-G)] of R11 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(101.0000 mm, 87.0000 mm): Reference field of Q2
-    @(99.8000 mm, 87.8000 mm): Pad 3 [/red] of Q1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(100.7800 mm, 89.4000 mm): Arc of Q2 on F.Silkscreen
     @(100.4500 mm, 89.4000 mm): Pad 2 [GND] of Q1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(101.0000 mm, 87.0000 mm): Reference field of Q2
-    @(102.2000 mm, 87.8000 mm): Pad 3 [/green] of Q2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(106.0000 mm, 87.0000 mm): Reference field of Q3
-    @(105.0000 mm, 87.8000 mm): Pad 3 [/white] of Q4 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(105.9800 mm, 89.4000 mm): Arc of Q3 on F.Silkscreen
-    @(105.6500 mm, 89.4000 mm): Pad 2 [GND] of Q4 on F.Cu
+    @(106.3800 mm, 89.4000 mm): Arc of Q3 on F.Silkscreen
+    @(106.0500 mm, 89.4000 mm): Pad 2 [GND] of Q4 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(117.2500 mm, 90.0000 mm): Circle of C4 on F.Silkscreen
@@ -202,20 +122,20 @@
     @(100.9000 mm, 87.9000 mm): Segment of Q1 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(106.1000 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
-    @(106.3000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
+    @(106.5000 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
+    @(106.7000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(106.1000 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
-    @(106.3000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
+    @(106.5000 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
+    @(106.7000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(105.6300 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
-    @(106.3000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
+    @(106.0300 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
+    @(106.7000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(106.3000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
-    @(105.6300 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
+    @(106.7000 mm, 87.9000 mm): Segment of Q3 on F.Silkscreen
+    @(106.0300 mm, 87.9000 mm): Segment of Q4 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(111.3800 mm, 88.2536 mm): Segment of R9 on F.Silkscreen
