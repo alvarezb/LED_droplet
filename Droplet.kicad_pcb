@@ -7217,7 +7217,7 @@
 		)
 	)
 	(gr_text "2"
-		(at 91.58 88.43 0)
+		(at 91.9 88.43 0)
 		(layer "B.SilkS")
 		(uuid "a7358761-970f-490a-a611-227297e53bb7")
 		(effects
@@ -7230,7 +7230,7 @@
 		)
 	)
 	(gr_text "Alvarez"
-		(at 105.15 89.73 0)
+		(at 105.23 89.73 0)
 		(layer "B.SilkS")
 		(uuid "b9fb33de-963c-4cc4-a963-166a6878b761")
 		(effects
