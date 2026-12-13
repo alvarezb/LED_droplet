@@ -5541,7 +5541,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ATtiny202-SSNR"
+		(property "Value" "ATtiny402-SSN"
 			(at 50.8 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5575,7 +5575,7 @@
 				)
 			)
 		)
-		(property "Description" "20MHz, 2kB Flash, 128B SRAM, 64B EEPROM, SOIC-8"
+		(property "Description" "20MHz, 4kB Flash, 256B SRAM, 128B EEPROM, SOIC-8"
 			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
@@ -5585,6 +5585,18 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "ATTINY402-SSN"
+			(at 48.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC Part" "C1339884"
+			(at 48.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "8"
 			(uuid "969a8ad1-88eb-4718-ac76-d355b148f5bc")
