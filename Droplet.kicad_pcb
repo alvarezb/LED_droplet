@@ -1139,6 +1139,18 @@
 				)
 			)
 		)
+		(property "MPN" "HL-5050RGBW-S1-A27"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa62ed5b-736e-45c4-a9d4-00f5bc1a07ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a14f97bd-75be-48f3-a5fa-ff76433f8146")
 		(sheetname "/")
 		(sheetfile "Droplet.kicad_sch")
@@ -1282,7 +1294,7 @@
 			(uuid "3780aa2c-5279-460a-b1c3-e99fd9dd1f1b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "ccdeda59-b043-414c-8bbe-34bb11a80e91")
 			(effects
@@ -1367,7 +1379,7 @@
 		(embedded_fonts no)
 		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/LED-SMD_8P-L5.0-W5.0-P1.20_HL-5050RGBW-S1-A27.wrl"
 			(offset
-				(xyz 0 -0 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5042,6 +5054,18 @@
 				)
 			)
 		)
+		(property "MPN" "HL-5050RGBW-S1-A27"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "934bc4e1-3f8b-49be-bed8-3182379c681a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/1d3e535a-f9b7-4f2d-ab56-c6f5fac63b22")
 		(sheetname "/")
 		(sheetfile "Droplet.kicad_sch")
@@ -5185,7 +5209,7 @@
 			(uuid "45e07faf-5034-47e9-a7db-cf487d70ad59")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "5f441007-73ac-4ba5-91a3-ab5ce18f7639")
 			(effects
@@ -5270,7 +5294,7 @@
 		(embedded_fonts no)
 		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/LED-SMD_8P-L5.0-W5.0-P1.20_HL-5050RGBW-S1-A27.wrl"
 			(offset
-				(xyz 0 -0 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
