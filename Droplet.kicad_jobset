@@ -1,0 +1,149 @@
+{
+  "jobs": [
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000001",
+      "type": "sch_erc",
+      "description": "ERC report (errors and warnings)",
+      "settings": {
+        "format": "report",
+        "units": "mm",
+        "severity": 48,
+        "output_filename": "Droplet-erc.rpt"
+      }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000002",
+      "type": "pcb_drc",
+      "description": "DRC report (refills zones, schematic parity)",
+      "settings": {
+        "format": "report",
+        "units": "mm",
+        "severity": 48,
+        "parity": true,
+        "refill_zones": true,
+        "save_board": false,
+        "report_all_track_errors": false,
+        "output_filename": "Droplet-drc.rpt"
+      }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000003",
+      "type": "pcb_export_gerbers",
+      "description": "Gerbers (F/B Mask = coverlay openings on flex)",
+      "settings": {
+        "layers": ["F.Cu", "B.Cu", "F.Paste", "B.Paste", "F.SilkS", "B.SilkS", "F.Mask", "B.Mask", "Edge.Cuts"],
+        "layers_to_include_on_all_layers": [],
+        "plot_footprint_values": false,
+        "plot_ref_des": true,
+        "plot_pad_numbers": false,
+        "plot_drawing_sheet": false,
+        "subtract_solder_mask_from_silk": true,
+        "use_drill_origin": false,
+        "check_zones": true,
+        "use_x2_format": false,
+        "include_netlist_attributes": false,
+        "disable_aperture_macros": false,
+        "use_protel_file_extension": true,
+        "precision": 6,
+        "create_gerber_job_file": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "output_dir": ""
+      }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000004",
+      "type": "pcb_export_drill",
+      "description": "Excellon drill (PTH and NPTH separate)",
+      "settings": {
+        "format": "excellon",
+        "drill_origin": "abs",
+        "units": "mm",
+        "zero_format": "decimal",
+        "excellon.mirror_y": false,
+        "excellon.minimal_header": false,
+        "excellon.combine_pth_npth": false,
+        "excellon.oval_drill_route": false,
+        "generate_map": false,
+        "map_format": "gerberx2",
+        "gerber_precision": 6,
+        "output_dir": ""
+      }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000005",
+      "type": "sch_export_bom",
+      "description": "Assembly BOM (Comment, Designator, Footprint, LCSC Part #)",
+      "settings": {
+        "fields_ordered": ["Value", "Reference", "Footprint", "LCSC Part", "MPN", "${QUANTITY}"],
+        "fields_labels": ["Comment", "Designator", "Footprint", "LCSC Part #", "MPN", "Quantity"],
+        "fields_group_by": ["Value", "Footprint", "LCSC Part"],
+        "sort_field": "Reference",
+        "field_delimiter": ",",
+        "string_delimiter": "\"",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "keep_tabs": false,
+        "keep_line_breaks": false,
+        "include_byte_order_mark": false,
+        "exclude_dnp": true,
+        "group_symbols": true,
+        "bom_preset_name": "",
+        "bom_format_preset_name": "",
+        "output_filename": "Droplet-bom.csv"
+      }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000006",
+      "type": "pcb_export_pos",
+      "description": "Raw placement (both sides, no DNP / BOM-excluded)",
+      "settings": {
+        "format": "csv",
+        "units": "mm",
+        "side": "both",
+        "use_drill_place_file_origin": false,
+        "smd_only": false,
+        "exclude_footprints_with_th": false,
+        "exclude_dnp": true,
+        "exclude_bom": true,
+        "negate_bottom_x": false,
+        "single_file": true,
+        "output_filename": "Droplet-pos-raw.csv"
+      }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-000000000007",
+      "type": "special_execute",
+      "description": "Convert placement to fab CPL (Designator, Mid X, Mid Y, Layer, Rotation)",
+      "settings": {
+        "command": "/usr/bin/python3 \"${KIPRJMOD}/scripts/convert_position.py\" \"${JOBSET_OUTPUT_WORK_PATH}Droplet-pos-raw-all-pos.csv\" \"${JOBSET_OUTPUT_WORK_PATH}Droplet-cpl.csv\"",
+        "ignore_exit_code": false,
+        "record_output": false
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-0000000000a1",
+      "type": "folder",
+      "description": "Reports",
+      "only": ["6d1e2a40-0d70-4b1a-9c01-000000000001", "6d1e2a40-0d70-4b1a-9c01-000000000002"],
+      "settings": { "output_path": "mfg" }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-0000000000a2",
+      "type": "archive",
+      "description": "Flex PCB gerbers + drill zip",
+      "only": ["6d1e2a40-0d70-4b1a-9c01-000000000003", "6d1e2a40-0d70-4b1a-9c01-000000000004"],
+      "settings": { "output_path": "mfg/Droplet-gerbers.zip", "format": "zip" }
+    },
+    {
+      "id": "6d1e2a40-0d70-4b1a-9c01-0000000000a3",
+      "type": "folder",
+      "description": "Assembly files (BOM + CPL)",
+      "only": ["6d1e2a40-0d70-4b1a-9c01-000000000005", "6d1e2a40-0d70-4b1a-9c01-000000000006", "6d1e2a40-0d70-4b1a-9c01-000000000007"],
+      "settings": { "output_path": "mfg" }
+    }
+  ],
+  "meta": { "version": 1 }
+}
