@@ -3704,16 +3704,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 123.19) (xy 140.97 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62e69361-db1a-4260-a3dd-25260180bc8a")
-	)
-	(wire
-		(pts
 			(xy 259.08 41.91) (xy 259.08 36.83)
 		)
 		(stroke
@@ -3801,16 +3791,6 @@
 			(type default)
 		)
 		(uuid "8a4c5f0a-6118-4755-9439-1de901703a45")
-	)
-	(wire
-		(pts
-			(xy 140.97 123.19) (xy 148.59 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90dc76c5-a47a-4720-8d56-7a4f53d5bd04")
 	)
 	(wire
 		(pts
@@ -5341,7 +5321,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+BATT")
 		(lib_id "power:+BATT")
 		(at 124.46 123.19 0)
 		(unit 1)
@@ -6222,7 +6201,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 43.18 48.26 0)
 		(unit 1)
@@ -6382,7 +6360,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+BATT")
 		(lib_id "power:+BATT")
 		(at 48.26 111.76 0)
 		(unit 1)
@@ -6538,7 +6515,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 148.59 123.19 180)
 		(unit 1)
@@ -7387,7 +7363,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:C_Small")
 		(lib_id "Device:C_Small")
 		(at 182.88 116.84 0)
 		(unit 1)
@@ -7425,6 +7400,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 182.88 116.84 0)
@@ -7545,7 +7525,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+BATT")
 		(lib_id "power:+BATT")
 		(at 30.48 120.65 0)
 		(unit 1)
@@ -7702,7 +7681,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:PWR_FLAG")
 		(lib_id "power:PWR_FLAG")
 		(at 162.56 121.92 0)
 		(unit 1)
@@ -7893,7 +7871,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+BATT")
 		(lib_id "power:+BATT")
 		(at 99.06 48.26 0)
 		(unit 1)
@@ -8161,7 +8138,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:+BATT")
 		(lib_id "power:+BATT")
 		(at 144.78 123.19 0)
 		(unit 1)
@@ -8898,87 +8874,6 @@
 			(project "Droplet"
 				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 140.97 118.11 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "f2d02466-7f9f-42e1-b027-6b8e26d34250")
-		(property "Reference" "TP3"
-			(at 138.43 113.5379 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+"
-			(at 138.43 116.0779 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 135.89 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 140.97 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "162bcc30-1644-4dee-ab95-6ff49fe8d070")
-		)
-		(instances
-			(project "Droplet"
-				(path "/f89e7577-b9ae-4f67-a197-60eee4caebd9"
-					(reference "TP3")
 					(unit 1)
 				)
 			)
