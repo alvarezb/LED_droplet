@@ -3296,7 +3296,7 @@
 		)
 		(uuid "f236c192-d223-49b3-b195-5ec896aeaedd")
 	)
-	(text "ATtiny202"
+	(text "ATtiny402"
 		(exclude_from_sim no)
 		(at 48.26 97.79 0)
 		(effects
