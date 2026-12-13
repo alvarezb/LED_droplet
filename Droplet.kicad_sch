@@ -4834,6 +4834,12 @@
 				)
 			)
 		)
+		(property "MPN" "HL-5050RGBW-S1-A27"
+			(at 254 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "6"
 			(uuid "0f10e0b6-38cf-45ba-9f29-eb2eb73afcc2")
 		)
@@ -6835,6 +6841,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "HL-5050RGBW-S1-A27"
+			(at 254 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "6"
 			(uuid "2b46af38-2071-46d5-9510-074b71561cf0")
