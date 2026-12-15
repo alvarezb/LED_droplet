@@ -42,3 +42,18 @@ fp-info-cache
 
 # KiCad local history snapshots
 .history/
+
+# --- Firmware (Code/firmware) ---------------------------------------------
+# Regenerable build output: ELF/HEX/objects are produced by `make`.
+Code/firmware/build/
+Code/firmware/bringup/build/
+
+# MPLAB ipecmd droppings (the Makefiles' `clean` target removes these too)
+Code/firmware/MPLABXLog.*
+Code/firmware/log.*
+Code/firmware/bringup/MPLABXLog.*
+Code/firmware/bringup/log.*
+
+# Vendor datasheet kept locally for reference, not worth 3.8 MB of history —
+# it is a free download from Microchip.
+Code/ATtiny*-DataSheet-*.pdf
