@@ -24,6 +24,8 @@ LED channels: low-side N-MOSFET, **active-HIGH** (gate HIGH = on); pins drive ga
 IR (IRM-H638T): **idle-HIGH, active-LOW** on PA3; 38 kHz demodulated; NEC.
 
 IR codes — NEC, addr 0x00, 8-bit command. Repeat frames sent on hold (brightness ±).
+Captured from the physical remote (originally `Code/IR codes.md`, removed in
+favour of this table after both were confirmed identical for all 21 buttons).
 All command values below are **hex (0x)**, not decimal.
 
 | Button | Cmd |
